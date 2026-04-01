@@ -1,0 +1,5 @@
+employeeName|employeeId|salary|departmentCode
+PURNA SAHU|101|200000.10|11
+Rina SAHU|102|210000.33|11
+Bhikari SAHU|103|260000.56|10
+Aswini SAHU|104|180000|8
